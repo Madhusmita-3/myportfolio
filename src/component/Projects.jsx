@@ -23,7 +23,7 @@ const Projects = () => {
   ];
 
   return (
-    <section className="projects-3d">
+    <section className="projects-3d" id="projects">
       <h2 className="projects-title">
         My <span>Projects</span>
       </h2>
@@ -37,7 +37,7 @@ const Projects = () => {
             <div className="project-card">
               <h3>{project.title}</h3>
               <p>{project.desc}</p>
-              <span className="tech-tag">Full Stack Project</span>
+              
             </div>
           </div>
         ))}

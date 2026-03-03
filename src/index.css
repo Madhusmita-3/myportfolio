@@ -52,6 +52,7 @@ ul{
 }
 ul li:hover a{
     color: #7cf03d;
+    text-decoration: underline;
 }
 .btn_nav {
   display: flex;
@@ -522,7 +523,7 @@ ul li:hover a{
   color: #22c55e;
 }
 
-/* Timeline line */
+
 .timeline {
   position: relative;
   max-width: 1100px;
@@ -567,8 +568,6 @@ ul li:hover a{
   }
 }
 
-
-/* Timeline items */
 .timeline-item {
   width: 50%;
   padding: 40px;
@@ -585,7 +584,6 @@ ul li:hover a{
   text-align: left;
 }
 
-/* Card */
 .project-card {
   background: linear-gradient(
     145deg,
@@ -600,8 +598,6 @@ ul li:hover a{
   transition: transform 0.7s ease, box-shadow 0.7s ease;
   position: relative;
 }
-
-/* 3D hover tilt */
 .timeline-item.left .project-card:hover {
   transform: rotateY(14deg) translateZ(50px);
   box-shadow: 0 60px 120px rgba(34, 197, 94, 0.35);
@@ -612,7 +608,7 @@ ul li:hover a{
   box-shadow: 0 60px 120px rgba(34, 197, 94, 0.35);
 }
 
-/* Text */
+
 .project-card h3 {
   font-size: 22px;
   margin-bottom: 15px;
@@ -635,7 +631,6 @@ ul li:hover a{
   border-radius: 20px;
 }
 
-/* Responsive */
 @media (max-width: 900px) {
   .timeline::before {
     left: 20px;
@@ -681,8 +676,6 @@ ul li:hover a{
   gap: 60px;
   flex-wrap: wrap;
 }
-
-/* LEFT SIDE */
 .contact-left {
   flex: 1;
   transform-style: preserve-3d;
@@ -703,8 +696,6 @@ ul li:hover a{
   font-size: 18px;
   opacity: 0.8;
 }
-
-/* FORM */
 .contact-form {
   flex: 1;
   padding: 40px;
@@ -752,8 +743,6 @@ ul li:hover a{
   resize: none;
   margin-bottom: 25px;
 }
-
-/* BUTTON */
 .contact-form button {
   width: 100%;
   padding: 14px;
@@ -794,8 +783,6 @@ ul li:hover a{
   transform: translateY(-6px) scale(1.05);
   box-shadow: 0 30px 80px rgba(34, 197, 94, 0.6);
 }
-
-/* RESPONSIVE */
 @media (max-width: 900px) {
   .contact-container {
     flex-direction: column;
@@ -872,4 +859,4 @@ ul li:hover a{
   letter-spacing: 1px;
 }
 
-/* 3D Floating Animation */
+

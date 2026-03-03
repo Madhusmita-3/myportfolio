@@ -1,7 +1,7 @@
 import React from "react";
 const Contact = () => {
   return (
-    <section className="contact-section">
+    <section className="contact-section" id="contact">
       <h2 className="contact-title">
         Get In <span>Touch</span>
       </h2>

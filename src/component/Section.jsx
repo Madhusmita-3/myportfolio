@@ -8,9 +8,9 @@ const Section=({data})=>{
     const{about}=data
     const{ btn}=data
     return(
-        <div>
-            <div className="hero">
-                <div className="hero-left"> 
+       
+            <section id='home' className="hero">
+                 <div className="hero-left"> 
                    
                         <h1>{name}</h1>
                         <h2>{domain_name}</h2>
@@ -21,9 +21,9 @@ const Section=({data})=>{
                      <div className="buttons">
                         <button className="btn"><FaArrowDownLong />{btn}</button>
                         <div className="social_icon">
-                            <a href=""><FaInstagramSquare size={50}  /></a>
-                            <a href=""><FaGithubSquare size={50} /></a>
-                            <a href=""><FaLinkedin  size={50}/></a>
+                            <a href="https://www.instagram.com/"><FaInstagramSquare size={50}  /></a>
+                            <a href="https://github.com/Madhusmita-3"><FaGithubSquare size={50} /></a>
+                            <a href="https://www.linkedin.com/in/madhusmitasahoo15/"><FaLinkedin  size={50}/></a>
                         </div>
                      </div>
                 </div>
@@ -41,9 +41,11 @@ const Section=({data})=>{
                 </div>
 
 
-             </div>   
+             </section>
 
-        </div>
+            
+
+           
     )
 }
 export default Section

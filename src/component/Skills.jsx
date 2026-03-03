@@ -38,7 +38,7 @@ const Skills = () => {
   ];
 
   return (
-    <section className="skills-section">
+    <section className="skills-section" id="skills">
       <h2 className="skills-title">My Skills</h2>
 
       <div className="skills-container">

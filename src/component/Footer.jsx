@@ -9,8 +9,8 @@ const Footer = () => {
 
         <div className="social-icons">
           <a href="#"><FaInstagram /></a>
-          <a href="#"><FaLinkedinIn /></a>
-          <a href="#"><FaGithub /></a>
+          <a href="https://www.linkedin.com/in/madhusmitasahoo15/"><FaLinkedinIn /></a>
+          <a href="https://github.com/Madhusmita-3"><FaGithub /></a>
           <a href="#"><FaEnvelope /></a>
         </div>
 
