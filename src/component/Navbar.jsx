@@ -9,9 +9,7 @@ const Navbar=()=>{
                     MADHUSMITA.
                 </div>
                 <ul className="navlist">
-                    {/* {
-                        arr.map((ele)=>{
-                            return( */}
+                   
                                 <li className="active">
                                     <a href="#home">home</a>
                                     </li>
@@ -27,9 +25,7 @@ const Navbar=()=>{
                                     <li className="active">
                                     <a href="#contact">contact</a>
                                 </li>
-                            {/* )
-                        })
-                    } */}
+                           
 
                 </ul>
                <a href="/Madhusmita_Sahoo_CV.pdf" download>
